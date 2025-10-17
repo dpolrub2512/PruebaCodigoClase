@@ -1,0 +1,10 @@
+package ejerciciosclase;
+
+public class Ejercicio_14R1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
